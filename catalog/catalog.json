@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T19:28:51Z",
+  "generatedAt": "2026-12-20T20:58:05Z",
   "apps": [
     {
       "id": "com.classly.app",
@@ -72,29 +72,29 @@
         "android": {
           "package": "apk",
           "packageName": "app.luma.luma",
-          "versionCode": 20800,
-          "versionName": "2.8.0",
+          "versionCode": 20900,
+          "versionName": "2.9.0",
           "minSdk": 24,
           "signingCertSha256": "aa3fbfd4b0a207894ae0e4b965e8469154694be3ed52e55abb2664f52d2473ad",
-          "url": "https://github.com/sallymillerdel/LikeStore/releases/download/com.luma.app-android-2.8.0/app.luma.luma-android-2.8.0.apk",
-          "sha256": "6fcab98213c636184fbf13e240650aa26610d04ef20bbdd45de3a7fe1701a9f1",
-          "sizeBytes": 68587019,
-          "changelog": "New icon with a teal accent. A plus button for quick entries, a weight sheet, categories on Today and hold-to-change portions. A new entry window and Windows header with a smoother launch, swipe, rounded hovers and a 14-bar chart.",
-          "releasedAt": "2026-12-20T19:28:51Z"
+          "url": "https://github.com/sallymillerdel/LikeStore/releases/download/com.luma.app-android-2.9.0/app.luma.luma-android-2.9.0.apk",
+          "sha256": "a6ff24bfb567d05dbdd201747bdcc39252c3eee672be7e3438df0001ef2f0269",
+          "sizeBytes": 68758291,
+          "changelog": "Today shows a red Kitchen closed card from your kitchen time until 10 hours later. A new Fasting timer switch in More adds a live clock to it. Bigger Windows icon.",
+          "releasedAt": "2026-12-20T20:58:05Z"
         },
         "windows": {
           "package": "zip",
           "entry": "luma.exe",
-          "versionName": "2.8.0",
+          "versionName": "2.9.0",
           "sourceId": "app.luma.luma",
-          "url": "https://github.com/sallymillerdel/LikeStore/releases/download/com.luma.app-windows-2.8.0/com.luma.app-win-2.8.0.zip",
-          "sha256": "9901ac9cb352944aa25a56607260a29b432186a6d1b7050930fab1c7b0f6f453",
-          "sizeBytes": 45290021,
-          "changelog": "New icon with a teal accent. A plus button for quick entries, a weight sheet, categories on Today and hold-to-change portions. A new entry window and Windows header with a smoother launch, swipe, rounded hovers and a 14-bar chart.",
-          "releasedAt": "2026-12-20T19:28:51Z"
+          "url": "https://github.com/sallymillerdel/LikeStore/releases/download/com.luma.app-windows-2.9.0/com.luma.app-win-2.9.0.zip",
+          "sha256": "c0e73dd9a5b8025d996695d715d04aa820b1b55f80393e7cef23cda4d4900287",
+          "sizeBytes": 45480367,
+          "changelog": "Today shows a red Kitchen closed card from your kitchen time until 10 hours later. A new Fasting timer switch in More adds a live clock to it. Bigger Windows icon.",
+          "releasedAt": "2026-12-20T20:58:05Z"
         }
       },
-      "icon": "https://sallymillerdel.github.io/LikeStore/icons/com.luma.app.png?v=c773785e76f4"
+      "icon": "https://sallymillerdel.github.io/LikeStore/icons/com.luma.app.png?v=c4f8976e35b0"
     },
     {
       "id": "com.whylist.app",
