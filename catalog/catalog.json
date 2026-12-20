@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-22T04:03:59Z",
+  "generatedAt": "2026-12-20T19:28:51Z",
   "apps": [
     {
       "id": "com.classly.app",
@@ -72,26 +72,26 @@
         "android": {
           "package": "apk",
           "packageName": "app.luma.luma",
-          "versionCode": 20704,
-          "versionName": "2.7.4",
+          "versionCode": 20800,
+          "versionName": "2.8.0",
           "minSdk": 24,
           "signingCertSha256": "aa3fbfd4b0a207894ae0e4b965e8469154694be3ed52e55abb2664f52d2473ad",
-          "url": "https://github.com/sallymillerdel/LikeStore/releases/download/com.luma.app-android-2.7.4/app.luma.luma-android-2.7.4.apk",
-          "sha256": "8bd5222de699e48b2d2ebed01c4bec85a46e3151bd2410a1eaf7e7e53fd0ff3d",
-          "sizeBytes": 67044895,
-          "changelog": "Android: the back gesture now steps back through tabs, the Weight/Eaten switch and open dialogs, and closes Luma only when there's nothing left to go back to. Windows: no changes, rebuilt as 2.7.3.",
-          "releasedAt": "2026-11-06T14:13:41Z"
+          "url": "https://github.com/sallymillerdel/LikeStore/releases/download/com.luma.app-android-2.8.0/app.luma.luma-android-2.8.0.apk",
+          "sha256": "6fcab98213c636184fbf13e240650aa26610d04ef20bbdd45de3a7fe1701a9f1",
+          "sizeBytes": 68587019,
+          "changelog": "New icon with a teal accent. A plus button for quick entries, a weight sheet, categories on Today and hold-to-change portions. A new entry window and Windows header with a smoother launch, swipe, rounded hovers and a 14-bar chart.",
+          "releasedAt": "2026-12-20T19:28:51Z"
         },
         "windows": {
           "package": "zip",
           "entry": "luma.exe",
-          "versionName": "2.7.3",
+          "versionName": "2.8.0",
           "sourceId": "app.luma.luma",
-          "url": "https://github.com/sallymillerdel/LikeStore/releases/download/com.luma.app-windows-2.7.3/com.luma.app-win-2.7.3.zip",
-          "sha256": "fc456748a5f730f40a591eb3629845b2054d41ba0bb3aaf4b593b17a89933543",
-          "sizeBytes": 44911235,
-          "changelog": "Android: the back gesture now steps back through tabs, the Weight/Eaten switch and open dialogs, and closes Luma only when there's nothing left to go back to. Windows: no changes, rebuilt as 2.7.3.",
-          "releasedAt": "2026-11-06T14:13:41Z"
+          "url": "https://github.com/sallymillerdel/LikeStore/releases/download/com.luma.app-windows-2.8.0/com.luma.app-win-2.8.0.zip",
+          "sha256": "9901ac9cb352944aa25a56607260a29b432186a6d1b7050930fab1c7b0f6f453",
+          "sizeBytes": 45290021,
+          "changelog": "New icon with a teal accent. A plus button for quick entries, a weight sheet, categories on Today and hold-to-change portions. A new entry window and Windows header with a smoother launch, swipe, rounded hovers and a 14-bar chart.",
+          "releasedAt": "2026-12-20T19:28:51Z"
         }
       },
       "icon": "https://sallymillerdel.github.io/LikeStore/icons/com.luma.app.png?v=c773785e76f4"
