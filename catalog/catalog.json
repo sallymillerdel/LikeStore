@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T20:58:05Z",
+  "generatedAt": "2026-12-22T10:55:48Z",
   "apps": [
     {
       "id": "com.classly.app",
@@ -72,26 +72,26 @@
         "android": {
           "package": "apk",
           "packageName": "app.luma.luma",
-          "versionCode": 20900,
-          "versionName": "2.9.0",
+          "versionCode": 20901,
+          "versionName": "2.9.1",
           "minSdk": 24,
           "signingCertSha256": "aa3fbfd4b0a207894ae0e4b965e8469154694be3ed52e55abb2664f52d2473ad",
-          "url": "https://github.com/sallymillerdel/LikeStore/releases/download/com.luma.app-android-2.9.0/app.luma.luma-android-2.9.0.apk",
-          "sha256": "a6ff24bfb567d05dbdd201747bdcc39252c3eee672be7e3438df0001ef2f0269",
-          "sizeBytes": 68758291,
-          "changelog": "Today shows a red Kitchen closed card from your kitchen time until 10 hours later. A new Fasting timer switch in More adds a live clock to it. Bigger Windows icon.",
-          "releasedAt": "2026-12-20T20:58:05Z"
+          "url": "https://github.com/sallymillerdel/LikeStore/releases/download/com.luma.app-android-2.9.1/app.luma.luma-android-2.9.1.apk",
+          "sha256": "4cfbbc6342f24cce1e3a6a6c13639e09f9f4c0d54b3b6b4a74b4b5a055d27f82",
+          "sizeBytes": 66496343,
+          "changelog": "Add a food to a new category right from Today. The food field stays in view above the keyboard, and the screen no longer comes back half empty after switching apps. Swiping between Weight and Eaten is gone. Launch screen icon matches the home screen.",
+          "releasedAt": "2026-12-22T10:55:48Z"
         },
         "windows": {
           "package": "zip",
           "entry": "luma.exe",
-          "versionName": "2.9.0",
+          "versionName": "2.9.1",
           "sourceId": "app.luma.luma",
-          "url": "https://github.com/sallymillerdel/LikeStore/releases/download/com.luma.app-windows-2.9.0/com.luma.app-win-2.9.0.zip",
-          "sha256": "c0e73dd9a5b8025d996695d715d04aa820b1b55f80393e7cef23cda4d4900287",
-          "sizeBytes": 45480367,
-          "changelog": "Today shows a red Kitchen closed card from your kitchen time until 10 hours later. A new Fasting timer switch in More adds a live clock to it. Bigger Windows icon.",
-          "releasedAt": "2026-12-20T20:58:05Z"
+          "url": "https://github.com/sallymillerdel/LikeStore/releases/download/com.luma.app-windows-2.9.1/com.luma.app-win-2.9.1.zip",
+          "sha256": "d403b58710da45c79b77cd41dbbbe2e61e45703784457ce2a1bf6bd021e702b9",
+          "sizeBytes": 45172677,
+          "changelog": "Add a food to a new category right from Today. The food field stays in view above the keyboard, and the screen no longer comes back half empty after switching apps. Swiping between Weight and Eaten is gone. Launch screen icon matches the home screen.",
+          "releasedAt": "2026-12-22T10:55:48Z"
         }
       },
       "icon": "https://sallymillerdel.github.io/LikeStore/icons/com.luma.app.png?v=c4f8976e35b0"
